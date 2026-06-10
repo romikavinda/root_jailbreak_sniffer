@@ -13,7 +13,7 @@ A Flutter Plugin to detect root on android and JailBreak on iOS
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'romikavinda' => 'romikavinda@yahoo.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'root_jailbreak_sniffer/Sources/root_jailbreak_sniffer/**/*'
   s.dependency 'Flutter'
   s.dependency       'IOSSecuritySuite', '~> 1.9.10'
   s.platform = :ios, '10.0'
